@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "5f17056b75c1f74113eebc62928a7fa58562d5389f4ec4fd4764b6320e0f27ae",
       "source": {
-        "revision": "ee718930b778ad53c19db9ef000a2ef1214a7bf1",
+        "revision": "633409d16357970237cdbd061fd2f6475fb361de",
         "path": "README.md",
-        "sha256": "af2eeba2e13c0528d19437fad4b57abd42d53089e75d2d32ad718b03fe0d0ecd",
+        "sha256": "d7b924f18053651d693b22bb7a2afa1944fa449b8775d186d2ed5fd3f5a0ce31",
         "authors": [
           "Lean4Human contributors"
         ],
@@ -27,12 +27,12 @@
       "reading": {
         "en": {
           "statement": "For all integers $v,t_1,t_2$, prove that $v(t_1+t_2)=vt_1+vt_2$.",
-          "title": "Staging check of displacement over two signed intervals",
+          "title": "Staging check of constant velocity over two signed intervals",
           "value": "The total displacement of two signed intervals can be computed from the sum of the increments."
         },
         "zh": {
           "statement": "对任意整数速度 $v$ 和两个带符号的整数时间增量 $t_1,t_2$，证明 $v(t_1+t_2)=vt_1+vt_2$。",
-          "title": "预发布验收：两段时间的位移",
+          "title": "预发布验收：两段带符号时间内的匀速位移",
           "value": "两个带符号的时间增量对应的位移之和，等于以同一速度在总时间增量内产生的位移。"
         }
       }
