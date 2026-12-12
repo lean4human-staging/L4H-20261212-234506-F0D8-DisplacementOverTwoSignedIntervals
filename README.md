@@ -1,4 +1,4 @@
-# Staging check of displacement over two signed intervals
+# Staging check of constant velocity over two signed intervals
 
 ## Original statement
 
@@ -11,6 +11,24 @@ Lean4Human staging acceptance sample, adapted from the publication test fixture 
 ## Definitions and assumptions
 
 Velocity and both time increments are arbitrary signed integers. Velocity is constant.
+
+## Source attribution
+
+Authors: Lean4Human contributors
+
+Location: https://github.com/the-omega-institute/lean4human/blob/80ebbf672278f36116087db17fd6470ee2a0686b/api/tests/publishing.rs#L72-L91 (fixture)
+
+This staging example applies the standard distributive law for integer multiplication over addition.
+
+Previous manuscript commit: `ee718930b778ad53c19db9ef000a2ef1214a7bf1`
+
+## 中文题名
+
+预发布验收：两段带符号时间内的匀速位移
+
+## 中文题面
+
+对任意整数速度 $v$ 和两个带符号的整数时间增量 $t_1,t_2$，证明 $v(t_1+t_2)=vt_1+vt_2$。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
